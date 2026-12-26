@@ -1,0 +1,19 @@
+PMO OFFICE PROJECT PLAN
+
+Project Name: PMO Office Management
+Project Manager: Aishwarya Shankar Kamble
+
+Objectives:
+1. Maintain centralized project records.
+2. Track office inventory.
+3. Improve remote team collaboration.
+4. Manage project planning activities.
+5. Synchronize updates using GitHub.
+
+Project Phases:
+Phase 1: Repository Setup
+Phase 2: Inventory Management
+Phase 3: Project Planning
+Phase 4: Collaboration and Updates
+
+Project Status: In Progress

@@ -11,3 +11,10 @@
 ## Notes
 - This inventory is maintained by the PMO team.
 - Project updates will be tracked using GitHub.
+
+## Inventory Update
+
+- New Project Added: PMO Collaboration Workflow
+- Updated By: Aishwarya Shankar Kamble
+- Status: Active
+- Changes made from local Virtual Machine.
